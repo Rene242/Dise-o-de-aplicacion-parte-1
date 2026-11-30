@@ -1,0 +1,488 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ViewActivity">
+
+    <ScrollView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:fillViewport="true"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <!-- Contenedor vertical: organiza todo de arriba hacia abajo -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Encabezado: logo y título -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:paddingTop="5dp"
+                android:paddingBottom="20dp">
+
+                <ImageView
+                    android:id="@+id/imagenview"
+                    android:layout_width="85dp"
+                    android:layout_height="85dp"
+                    android:src="@mipmap/logocop"
+                    android:contentDescription="Logo Audio Coppel" />
+
+                <TextView
+                    android:id="@+id/textView"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Audio Coppel"
+                    android:textColor="#021693"
+                    android:textSize="30sp"
+                    android:textStyle="bold"
+                    android:gravity="center" />
+            </LinearLayout>
+
+            <!-- Descripción -->
+            <TextView
+                android:id="@+id/textView9"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="20dp"
+                android:text="Encuentra aquí la gran variedad de música que Coppel selecciona para ti; no olvides compartir para recibir grandes recompensas."
+                android:textColor="#031583"
+                android:textSize="16sp" />
+
+            <!-- Canción 1 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="16dp">
+
+                <Button
+                    android:id="@+id/play1"
+                    android:layout_width="43dp"
+                    android:layout_height="37dp"
+                    android:foreground="@drawable/play"
+                    android:contentDescription="Reproducir canción 1" />
+
+                <TextView
+                    android:id="@+id/cancion1"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginStart="10dp"
+                    android:layout_marginEnd="10dp"
+                    android:text="buenos_dias"
+                    android:textColor="#000000"
+                    android:textSize="16sp" />
+
+                <Button
+                    android:id="@+id/share1"
+                    android:layout_width="43dp"
+                    android:layout_height="37dp"
+                    android:layout_marginEnd="10dp"
+                    android:foreground="@drawable/share"
+                    android:contentDescription="Compartir canción 1" />
+
+                <Button
+                    android:id="@+id/blue1"
+                    android:layout_width="43dp"
+                    android:layout_height="37dp"
+                    android:foreground="@drawable/blue"
+                    android:contentDescription="Enviar canción 1 por Bluetooth" />
+            </LinearLayout>
+
+            <!-- Canción 2 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="16dp">
+
+                <Button
+                    android:id="@+id/play2"
+                    android:layout_width="43dp"
+                    android:layout_height="37dp"
+                    android:foreground="@drawable/play"
+                    android:contentDescription="Reproducir canción 2" />
+
+                <TextView
+                    android:id="@+id/cancion2"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginStart="10dp"
+                    android:layout_marginEnd="10dp"
+                    android:text="hola_mundo"
+                    android:textColor="#000000"
+                    android:textSize="16sp" />
+
+                <Button
+                    android:id="@+id/share2"
+                    android:layout_width="43dp"
+                    android:layout_height="37dp"
+                    android:layout_marginEnd="10dp"
+                    android:foreground="@drawable/share"
+                    android:contentDescription="Compartir canción 2" />
+
+                <Button
+                    android:id="@+id/blue2"
+                    android:layout_width="43dp"
+                    android:layout_height="37dp"
+                    android:foreground="@drawable/blue"
+                    android:contentDescription="Enviar canción 2 por Bluetooth" />
+            </LinearLayout>
+
+            <!-- Canción 3 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="16dp">
+
+                <Button
+                    android:id="@+id/play3"
+                    android:layout_width="43dp"
+                    android:layout_height="37dp"
+                    android:foreground="@drawable/play"
+                    android:contentDescription="Reproducir canción 3" />
+
+                <TextView
+                    android:id="@+id/cancion3"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginStart="10dp"
+                    android:layout_marginEnd="10dp"
+                    android:text="te_vas"
+                    android:textColor="#000000"
+                    android:textSize="16sp" />
+
+                <Button
+                    android:id="@+id/share3"
+                    android:layout_width="43dp"
+                    android:layout_height="37dp"
+                    android:layout_marginEnd="10dp"
+                    android:foreground="@drawable/share"
+                    android:contentDescription="Compartir canción 3" />
+
+                <Button
+                    android:id="@+id/blue3"
+                    android:layout_width="43dp"
+                    android:layout_height="37dp"
+                    android:foreground="@drawable/blue"
+                    android:contentDescription="Enviar canción 3 por Bluetooth" />
+            </LinearLayout>
+
+            <!-- Canción 4 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="16dp">
+
+                <Button
+                    android:id="@+id/play4"
+                    android:layout_width="43dp"
+                    android:layout_height="37dp"
+                    android:foreground="@drawable/play"
+                    android:contentDescription="Reproducir canción 4" />
+
+                <TextView
+                    android:id="@+id/cancion4"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginStart="10dp"
+                    android:layout_marginEnd="10dp"
+                    android:text="iphone_ding"
+                    android:textColor="#000000"
+                    android:textSize="16sp" />
+
+                <Button
+                    android:id="@+id/share4"
+                    android:layout_width="43dp"
+                    android:layout_height="37dp"
+                    android:layout_marginEnd="10dp"
+                    android:foreground="@drawable/share"
+                    android:contentDescription="Compartir canción 4" />
+
+                <Button
+                    android:id="@+id/blue4"
+                    android:layout_width="43dp"
+                    android:layout_height="37dp"
+                    android:foreground="@drawable/blue"
+                    android:contentDescription="Enviar canción 4 por Bluetooth" />
+            </LinearLayout>
+
+            <!-- Canción 5 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="16dp">
+
+                <Button
+                    android:id="@+id/play5"
+                    android:layout_width="43dp"
+                    android:layout_height="37dp"
+                    android:foreground="@drawable/play"
+                    android:contentDescription="Reproducir canción 5" />
+
+                <TextView
+                    android:id="@+id/cancion5"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginStart="10dp"
+                    android:layout_marginEnd="10dp"
+                    android:text="notificacion"
+                    android:textColor="#000000"
+                    android:textSize="16sp" />
+
+                <Button
+                    android:id="@+id/share5"
+                    android:layout_width="43dp"
+                    android:layout_height="37dp"
+                    android:layout_marginEnd="10dp"
+                    android:foreground="@drawable/share"
+                    android:contentDescription="Compartir canción 5" />
+
+                <Button
+                    android:id="@+id/blue5"
+                    android:layout_width="43dp"
+                    android:layout_height="37dp"
+                    android:foreground="@drawable/blue"
+                    android:contentDescription="Enviar canción 5 por Bluetooth" />
+            </LinearLayout>
+
+            <!-- Canción 6 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="16dp">
+
+                <Button
+                    android:id="@+id/play6"
+                    android:layout_width="43dp"
+                    android:layout_height="37dp"
+                    android:foreground="@drawable/play"
+                    android:contentDescription="Reproducir canción 6" />
+
+                <TextView
+                    android:id="@+id/cancion6"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginStart="10dp"
+                    android:layout_marginEnd="10dp"
+                    android:text="mario"
+                    android:textColor="#000000"
+                    android:textSize="16sp" />
+
+                <Button
+                    android:id="@+id/share6"
+                    android:layout_width="43dp"
+                    android:layout_height="37dp"
+                    android:layout_marginEnd="10dp"
+                    android:foreground="@drawable/share"
+                    android:contentDescription="Compartir canción 6" />
+
+                <Button
+                    android:id="@+id/blue6"
+                    android:layout_width="43dp"
+                    android:layout_height="37dp"
+                    android:foreground="@drawable/blue"
+                    android:contentDescription="Enviar canción 6 por Bluetooth" />
+            </LinearLayout>
+
+            <!-- Canción 7 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="16dp">
+
+                <Button
+                    android:id="@+id/play7"
+                    android:layout_width="43dp"
+                    android:layout_height="37dp"
+                    android:foreground="@drawable/play"
+                    android:contentDescription="Reproducir canción 7" />
+
+                <TextView
+                    android:id="@+id/cancion7"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginStart="10dp"
+                    android:layout_marginEnd="10dp"
+                    android:text="pacman"
+                    android:textColor="#000000"
+                    android:textSize="16sp" />
+
+                <Button
+                    android:id="@+id/share7"
+                    android:layout_width="43dp"
+                    android:layout_height="37dp"
+                    android:layout_marginEnd="10dp"
+                    android:foreground="@drawable/share"
+                    android:contentDescription="Compartir canción 7" />
+
+                <Button
+                    android:id="@+id/blue7"
+                    android:layout_width="43dp"
+                    android:layout_height="37dp"
+                    android:foreground="@drawable/blue"
+                    android:contentDescription="Enviar canción 7 por Bluetooth" />
+            </LinearLayout>
+
+            <!-- Canción 8 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="16dp">
+
+                <Button
+                    android:id="@+id/play8"
+                    android:layout_width="43dp"
+                    android:layout_height="37dp"
+                    android:foreground="@drawable/play"
+                    android:contentDescription="Reproducir canción 8" />
+
+                <TextView
+                    android:id="@+id/cancion8"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginStart="10dp"
+                    android:layout_marginEnd="10dp"
+                    android:text="pato"
+                    android:textColor="#000000"
+                    android:textSize="16sp" />
+
+                <Button
+                    android:id="@+id/share8"
+                    android:layout_width="43dp"
+                    android:layout_height="37dp"
+                    android:layout_marginEnd="10dp"
+                    android:foreground="@drawable/share"
+                    android:contentDescription="Compartir canción 8" />
+
+                <Button
+                    android:id="@+id/blue8"
+                    android:layout_width="43dp"
+                    android:layout_height="37dp"
+                    android:foreground="@drawable/blue"
+                    android:contentDescription="Enviar canción 8 por Bluetooth" />
+            </LinearLayout>
+
+            <!-- Canción 9 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="16dp">
+
+                <Button
+                    android:id="@+id/play9"
+                    android:layout_width="43dp"
+                    android:layout_height="37dp"
+                    android:foreground="@drawable/play"
+                    android:contentDescription="Reproducir canción 9" />
+
+                <TextView
+                    android:id="@+id/cancion9"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginStart="10dp"
+                    android:layout_marginEnd="10dp"
+                    android:text="coche"
+                    android:textColor="#000000"
+                    android:textSize="16sp" />
+
+                <Button
+                    android:id="@+id/share9"
+                    android:layout_width="43dp"
+                    android:layout_height="37dp"
+                    android:layout_marginEnd="10dp"
+                    android:foreground="@drawable/share"
+                    android:contentDescription="Compartir canción 9" />
+
+                <Button
+                    android:id="@+id/blue9"
+                    android:layout_width="43dp"
+                    android:layout_height="37dp"
+                    android:foreground="@drawable/blue"
+                    android:contentDescription="Enviar canción 9 por Bluetooth" />
+            </LinearLayout>
+
+            <!-- Canción 10 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="16dp">
+
+                <Button
+                    android:id="@+id/play10"
+                    android:layout_width="43dp"
+                    android:layout_height="37dp"
+                    android:foreground="@drawable/play"
+                    android:contentDescription="Reproducir canción 10" />
+
+                <TextView
+                    android:id="@+id/cancion10"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginStart="10dp"
+                    android:layout_marginEnd="10dp"
+                    android:text="whatsapp"
+                    android:textColor="#000000"
+                    android:textSize="16sp" />
+
+                <Button
+                    android:id="@+id/share10"
+                    android:layout_width="43dp"
+                    android:layout_height="37dp"
+                    android:layout_marginEnd="10dp"
+                    android:foreground="@drawable/share"
+                    android:contentDescription="Compartir canción 10" />
+
+                <Button
+                    android:id="@+id/blue10"
+                    android:layout_width="43dp"
+                    android:layout_height="37dp"
+                    android:foreground="@drawable/blue"
+                    android:contentDescription="Enviar canción 10 por Bluetooth" />
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
